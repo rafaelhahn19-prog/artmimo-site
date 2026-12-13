@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "node -e \"const fs=require('node:fs');fs.rmSync('dist',{recursive:true,force:true});fs.cpSync('Art_Mimo_Marketing_Esboco','dist',{recursive:true});fs.copyFileSync('CNAME','dist/CNAME');\"",
     "preview": "vite preview"
   },
   "devDependencies": {
